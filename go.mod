@@ -7,7 +7,7 @@ require (
 	github.com/bytedance/sonic v1.15.2
 	github.com/cloudwego/hertz v0.10.6
 	github.com/eclipse/paho.golang v0.23.0
-	github.com/expr-lang/expr v1.17.8
+	github.com/expr-lang/expr v1.18.1
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/golang-jwt/jwt/v5 v5.3.1
 	github.com/hertz-contrib/http2 v0.1.8
